@@ -1,0 +1,5 @@
+# Git auto-CRLF handling
+* text=auto
+*.geojson text eol=lf
+*.qmd text eol=lf
+*.html text eol=lf
